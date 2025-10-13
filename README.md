@@ -56,14 +56,28 @@ I started troubleshooting the issue regarding the about page first. I realized t
 
 → After adding in this code, I received an error regarding 'inHousePart'. On lines 33, 35, and 39, I added in inHousePartRepository to the public class BootStrapData. Lastly, on line 7 of BootStrapData.java, I imported a class for inHousePart. After these items were completed, all of my errors surrounding 'inHousePart' were corrected. 
 
-→ I then ran the application and was met with no issues. Commited and pushed to GitLab.
+→ I then ran the application and was met with no issues on localhost:8080. Commited and pushed to GitLab.
 
 > ## F.  Add a “Buy Now” button to your product list. Your “Buy Now” button must meet each of the following parameters: 
 > - ### The “Buy Now” button must be next to the buttons that update and delete products. 
 > - ### The button should decrement the inventory of that product by one. It should not affect the inventory of any of the associated parts. 
 > - ### Display a message that indicates the success or failure of a purchase.
 
-→ 
+→ On mainScreen.html, I edited line 86 to add in a 'Buy Now' button next to the existing update/delete buttons. Additionally, I ensured it mapped correctly to /buyProduct controller that I created. 
+
+→ Next, I created BuyProductController.java and edited all lines on the document. The file path is d287-java-frameworks→ src→ main→ java→ com.example.demo→ controllers. This controller ensures that when the 'Buy Now!' button is successful, is decrements that products inventory by 1. I also ensured it shows success or failure of purchase. 
+
+→ Lastly, I knew I needed to set up html templates with the success or either error messages stemming from the 'Buy now' button. I created confirmBuySuccess.html and confirmBuyFailure.html. Both of these are super simple HTML templates with simple text confirming successful purchase or purchase failure. 
+
+→ On mainScreen.html, on line 20, I added in a 'h4' element to add in a slogan under my page title. 
+
+→ On mainScreen.html, I edited lines 16, 21, 32, 33, 34, 48, 50, 69, 70, 84, 86, and 87. I edited these lines to Reflect different colors that I thought would look more pleasing against the beige. 
+
+→ On mainScreen.html, I edited lines 34 and 70 to changes the font to Times New Roman on the tables. I then edited lines 32, 33, and 69 to change the font on the buttons just below the search bar under parts and products. 
+
+→ On about.html, I edited lines 29 to change the font and color of about button. 
+
+→ Ran the application and was met with no issues on localhost:8080. Commited and pushed to GitLab.
 
 > ## G.  Modify the parts to track maximum and minimum inventory by doing the following: 
 > - ### Add additional fields to the part entity for maximum and minimum inventory. 
