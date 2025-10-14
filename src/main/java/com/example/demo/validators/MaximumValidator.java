@@ -17,7 +17,6 @@ import javax.validation.ConstraintValidatorContext;
 public class MaximumValidator implements ConstraintValidator<ValidMaximum, Part> {
     @Autowired
     private ApplicationContext context;
-    public static ApplicationContext myContext;
 
     @Override
     public void initialize(ValidMaximum constraintAnnotation) {

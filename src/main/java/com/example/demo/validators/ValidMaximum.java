@@ -1,7 +1,5 @@
 package com.example.demo.validators;
 
-import com.example.demo.validators.MaximumValidator;
-
 import javax.validation.Constraint;
 import javax.validation.Payload;
 import java.lang.annotation.ElementType;

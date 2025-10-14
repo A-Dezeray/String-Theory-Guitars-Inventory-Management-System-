@@ -119,4 +119,4 @@ I started troubleshooting the issue regarding the about page first. I realized t
 
 > ## J.  Remove the class files for any unused validators in order to clean your code.
 
-→ 
+→ Deleted validDeletePart.java and deletePartValidator.java. Deleted '@validDeletePart' from part.java. I deleted three unused imports from priceProductValidator.java. Deleted an unused class from maximumValidator.java. Lastly, I deleted one unused import from validMaximum.java. 
