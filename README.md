@@ -86,7 +86,19 @@ I started troubleshooting the issue regarding the about page first. I realized t
 > - ### Rename the file the persistent storage is saved to. 
 > - ### Modify the code to enforce that the inventory is between or at the minimum and maximum value.
 
-→ 
+→ I started with Part.java. The file path is d287-java-frameworks→ src→ main→ java→ com.example.demo→ domain. I edited lines 22, 23, 35-39, 53-54, 62-63, and 110-124. I edited these lines to add fields for minimum and maximum inventory. I added new constructors for those new fields as well to include get and set functions. 
+
+→ Next, I went to BootStrapData.Java. I edited lines 54-55, 63-64, 74-75, 84-85, 94-95, and 105-105. On these lines, I added in minimum and maximum inventory values for my sample inventory parts. 
+
+→ On mainScreen.html, I edited lines 40, 41, 50, and 51. On these lines specifically, I added inputs for both minimum and maximum inventories for the sample inventory. 
+
+→ I have renamed the database file for the project to String-Theory-Storage. Additionally, I ensured the name was changed in the application.properties file (edited line 6) and both names matched. The file path for this file is d287-java-frameworks→ src→ main→ resources→ application.properties. 
+
+→ I went back to part.java and created a method on lines 136-143. I did this to ensure the program checks is the inventory is valid and return true or return false in anything otherwise.  
+
+→ After all parts were done, I realized I needed to create validators for Maximum and Minimum to ensure all my values are handled correctly with logic. The file path for these files is as follows: d287-java-frameworks→ src→ main→ java→ com.example.demo→ validators. 
+
+→ Lastly, I updated a few files under the templates folders. While it wasn't required, I edited these files for customization. I edited the following files, specifically, lines 9 and 12 to reflect background color, image, font, and centered: confirmationAddPart.html, confirmationAddProduct.html, confirmationAssocPart.html, confirmationDeletePart.html, and confirmationDeleteProduct.html. I edited lines 7 and 9 on saveProductScreen.html to reflect background color, image, font, and centered. I edited inHousePartForm.html, lines 9 and 30, to reflect background color, image, font, and center. I edited negativeError.html, lines 7 and 9, to reflect background color, image, font, and center. I edited outsourcedPartForm.html, lines 9 and 29, to reflect background color, image, font, and center. Lastly, I edited productForm.html, on lines 11 and 74, to reflect background color, image, font, center, and the footer.
 
 > ## H.  Add validation for between or at the maximum and minimum fields. The validation must include the following: 
 > - ### Display error messages for low inventory when adding and updating parts if the inventory is less than the minimum number of parts. 

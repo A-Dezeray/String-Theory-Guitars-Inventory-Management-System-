@@ -51,6 +51,8 @@ public class BootStrapData implements CommandLineRunner {
             body.setInv(17);
             body.setPrice(95.00);
             body.setId(100L);
+            body.setMinInv(1);
+            body.setMaxInv(100);
             inhousePartRepository.save(body);
 
             InhousePart neck = new InhousePart();
@@ -58,6 +60,8 @@ public class BootStrapData implements CommandLineRunner {
             neck.setInv(22);
             neck.setPrice(60.00);
             neck.setId(101L);
+            neck.setMinInv(1);
+            neck.setMaxInv(100);
             inhousePartRepository.save(neck);
 
             // Outsourced Parts
@@ -67,6 +71,8 @@ public class BootStrapData implements CommandLineRunner {
             strings.setInv(75);
             strings.setPrice(12.00);
             strings.setId(200L);
+            strings.setMinInv(1);
+            strings.setMaxInv(100);
             outsourcedPartRepository.save(strings);
 
             OutsourcedPart pickups = new OutsourcedPart();
@@ -75,6 +81,8 @@ public class BootStrapData implements CommandLineRunner {
             pickups.setInv(28);
             pickups.setPrice(45.00);
             pickups.setId(201L);
+            pickups.setMinInv(1);
+            pickups.setMaxInv(100);
             outsourcedPartRepository.save(pickups);
 
             OutsourcedPart tuners = new OutsourcedPart();
@@ -83,6 +91,8 @@ public class BootStrapData implements CommandLineRunner {
             tuners.setInv(30);
             tuners.setPrice(18.00);
             tuners.setId(202L);
+            tuners.setMinInv(1);
+            tuners.setMaxInv(100);
             outsourcedPartRepository.save(tuners);
 
             OutsourcedPart picks = new OutsourcedPart();
@@ -91,6 +101,8 @@ public class BootStrapData implements CommandLineRunner {
             picks.setInv(34);
             picks.setPrice(4.00);
             picks.setId(203L);
+            picks.setMinInv(1);
+            picks.setMaxInv(100);
             outsourcedPartRepository.save(picks);
 
             // Products
