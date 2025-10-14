@@ -24,11 +24,13 @@ import javax.validation.Valid;
  *
  *
  */
+@SuppressWarnings("SameReturnValue")
 @Controller
 public class AddInhousePartController{
     @Autowired
     private ApplicationContext context;
 
+    @SuppressWarnings("SameReturnValue")
     @GetMapping("/showFormAddInPart")
     public String showFormAddInhousePart(Model theModel){
         InhousePart inhousepart=new InhousePart();
@@ -39,6 +41,7 @@ public class AddInhousePartController{
     @PostMapping("/showFormAddInPart")
     public String submitForm(@Valid @ModelAttribute("inhousepart") InhousePart part, BindingResult theBindingResult, Model theModel){
         theModel.addAttribute("inhousepart",part);
+
         if(theBindingResult.hasErrors()){
             return "InhousePartForm";
         }

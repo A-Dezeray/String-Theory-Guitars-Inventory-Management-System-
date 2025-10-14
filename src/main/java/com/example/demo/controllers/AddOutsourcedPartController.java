@@ -30,6 +30,7 @@ public class AddOutsourcedPartController {
     @Autowired
     private ApplicationContext context;
 
+    @SuppressWarnings("SameReturnValue")
     @GetMapping("/showFormAddOutPart")
     public String showFormAddOutsourcedPart(Model theModel){
         Part part=new OutsourcedPart();
@@ -46,8 +47,11 @@ public class AddOutsourcedPartController {
         else{
         OutsourcedPartService repo=context.getBean(OutsourcedPartServiceImpl.class);
         OutsourcedPart op=repo.findById((int)part.getId());
-        if(op!=null)part.setProducts(op.getProducts());
-            repo.save(part);
+        if(op!=null) {
+            part.setProducts(op.getProducts());
+        }
+
+        repo.save(part);
         return "confirmationaddpart";}
     }
 

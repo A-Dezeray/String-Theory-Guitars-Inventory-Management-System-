@@ -109,7 +109,13 @@ I started troubleshooting the issue regarding the about page first. I realized t
 
 > ## I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.
 
-→ 
+→ Created four unit tests within partTest.java. I edited lines 160-194. The file path is d287-java-frameworks→ src→ test→ java→ com.example.demo→ domain→ partTest.java. 
+
+→ I was having issues submitting the form for inHouseParts. I looked back over my code and made some changes to InHousePartForm.html. I fixed typos on line 32 and 34. On lines 36-40 and lines 16-18, I added in extra code that I should've added in earlier to account for error. Next, I edited lines 27 and 33 on AddInHouseController.java. Here, All I get was fix the controllers. No further issues with inHouse. 
+
+→ I was having the same issue with outsourced parts. I started with the controller and on line 33, I added an extra controller. Next, I opened OutsourcedPartForm.html and edited lines 12-15 and lines 36-40, I added extra code to account for errors. Still on the same file, I edited lines 28-32 to correctly added in max/min inventory fields as I noticed I did not have those in there correctly. 
+
+→ Retested everything and it is behaving as expected. Commit and pushed. 
 
 > ## J.  Remove the class files for any unused validators in order to clean your code.
 
