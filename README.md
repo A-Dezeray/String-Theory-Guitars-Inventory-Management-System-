@@ -105,7 +105,7 @@ I started troubleshooting the issue regarding the about page first. I realized t
 > - ### Display error messages for low inventory when adding and updating products lowers the part inventory below the minimum. 
 > - ### Display error messages when adding and updating parts if the inventory is greater than the maximum.
 
-→
+→ Looking over all the instructions, it looks as if I did some og Part H in Part G. From here, I updated EnufParts validator to include extra logic for updating/adding a product/parts. I edited lines 37 and 38. 
 
 > ## I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.
 
