@@ -19,6 +19,7 @@ import java.util.Set;
 @Table(name="Products")
 @ValidProductPrice
 @ValidEnufParts
+
 public class Product implements Serializable {
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
@@ -48,48 +49,60 @@ public class Product implements Serializable {
     }
 
     public long getId() {
+
         return id;
     }
 
     public void setId(long id) {
+
         this.id = id;
     }
 
     public String getName() {
+
         return name;
     }
 
     public void setName(String name) {
+
         this.name = name;
     }
 
     public double getPrice() {
+
         return price;
     }
 
     public void setPrice(double price) {
+
         this.price = price;
     }
 
     public int getInv() {
+
         return inv;
     }
 
     public void setInv(int inv) {
+
         this.inv = inv;
     }
 
     public Set<Part> getParts() {
+
         return parts;
     }
 
     public void setParts(Set<Part> parts) {
+
         this.parts = parts;
     }
 
     public String toString(){
+
         return this.name;
     }
+
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
@@ -102,6 +115,7 @@ public class Product implements Serializable {
 
     @Override
     public int hashCode() {
+
         return (int) (id ^ (id >>> 32));
     }
 }

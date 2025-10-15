@@ -1,8 +1,8 @@
 # WESTERN GOVERNORS UNIVERSITY 
 ## D287 – JAVA FRAMEWORKS
 
-    My name is Aliyah Crowe. My student ID is 011883239. My instructor is Mel Tomeo. I have completed this Project on October 8th, 2025. **
-
+    My name is Aliyah Crowe. My student ID is 011883239. My instructor is Mel Tomeo. I have completed this Project on October 15th, 2025. **
+![What is this](owl2.svg)
 # TASK REQUIREMENTS:
 > ## A.  Create your subgroup and project by logging into GitLab using the web link provided and using the “GitLab How-To” web link, and do the following: 
 > - ### Clone the project to the IDE.
@@ -120,3 +120,16 @@ I started troubleshooting the issue regarding the about page first. I realized t
 > ## J.  Remove the class files for any unused validators in order to clean your code.
 
 → Deleted validDeletePart.java and deletePartValidator.java. Deleted '@validDeletePart' from part.java. I deleted three unused imports from priceProductValidator.java. Deleted an unused class from maximumValidator.java. Lastly, I deleted one unused import from validMaximum.java. 
+
+>## Final Changes
+
+→ I was going through the program ensuring everything worked and looked as expected before going to submit and saw one error. That error was whenever I went to submit a new product, the products inventory would not save and would only save a value in the inventory field when I decided to update the item. I opened three files and looked at them closely. Those files are as follows: addProductController.java, product.java, and productForm.html. I edited Product.java and productForm.html by only adding in spaces to format the document, essentially making the code easier on the eyes. On addProductController.java, I edited lines 93-96, by commenting out code. Ran the program again and the error was fixed. Now all the inventory values are successfully saving the first time. 
+
+→ Lastly, I added in a few cosmetic changes to productForm.html, inHousePartForm.html, and outsourcedPartForm.html. 
+
+- On ProductForm.html, I edited line 19 for styling. On lines 10-12, I added in bootstrap css. On line 15 I updated the body to include Times New Roman font. On lines 49 and 69, I updated styling for width and color. On lines 42, 66, and 91, I added in breaks for spacing. On lines 17, 47, and 72, I added an underline. Lastly, On line 94, I edited the button element. 
+- On inHousePartForm.html, I edited line 10 to add in bootstrap css. On line 15, I edited the body to include Times New Roman font. On line 18, I added in an underline. On line 20, edited styling of form. On line 54 added in a break. On line 57, edited button to include styling. 
+- On outsourcedPartForm.html, I edited line 10 to add in bootstrap css. On line 15, updated the body to include Times New Roman font. On line 17, I included an underline. On line 19, I edited the style of the form. On line 52, added in a break. 
+
+→ Performed Final check, everything seems to be in working order. Commit and pushed.
+![What is this](owl.svg)

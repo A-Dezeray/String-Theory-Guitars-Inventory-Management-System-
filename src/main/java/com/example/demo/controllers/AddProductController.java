@@ -6,6 +6,7 @@ import com.example.demo.service.PartService;
 import com.example.demo.service.PartServiceImpl;
 import com.example.demo.service.ProductService;
 import com.example.demo.service.ProductServiceImpl;
+import com.example.demo.validators.ValidEnufParts;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.ApplicationContext;
 import org.springframework.stereotype.Controller;
@@ -23,6 +24,7 @@ import java.util.List;
  *
  *
  */
+@ValidEnufParts
 @Controller
 public class AddProductController {
     @Autowired
@@ -32,6 +34,7 @@ public class AddProductController {
     private static Product product1;
     private Product product;
 
+    @SuppressWarnings("SameReturnValue")
     @GetMapping("/showFormAddProduct")
     public String showFormAddPart(Model theModel) {
         theModel.addAttribute("parts", partService.findAll());
@@ -39,6 +42,7 @@ public class AddProductController {
         product1=product;
         theModel.addAttribute("product", product);
 
+        @SuppressWarnings("DuplicatedCode")
         List<Part>availParts=new ArrayList<>();
         for(Part p: partService.findAll()){
             if(!product.getParts().contains(p))availParts.add(p);
@@ -61,6 +65,7 @@ public class AddProductController {
                 System.out.println("Error Message " + e.getMessage());
             }
             theModel.addAttribute("parts", partService.findAll());
+            @SuppressWarnings("DuplicatedCode")
             List<Part>availParts=new ArrayList<>();
             for(Part p: partService.findAll()){
                 if(!product2.getParts().contains(p))availParts.add(p);
@@ -85,14 +90,15 @@ public class AddProductController {
                     }
                 }
             }
-            else{
-                product.setInv(0);
-            }
+            //else{
+                //product.setInv(0);
+            //}
             repo.save(product);
             return "confirmationaddproduct";
         }
     }
 
+    @SuppressWarnings("SameReturnValue")
     @GetMapping("/showProductFormForUpdate")
     public String showProductFormForUpdate(@RequestParam("productID") int theId, Model theModel) {
         theModel.addAttribute("parts", partService.findAll());
@@ -112,6 +118,7 @@ public class AddProductController {
         return "productForm";
     }
 
+    @SuppressWarnings("SameReturnValue")
     @GetMapping("/deleteproduct")
     public String deleteProduct(@RequestParam("productID") int theId, Model theModel) {
         ProductService productService = context.getBean(ProductServiceImpl.class);
@@ -128,6 +135,7 @@ public class AddProductController {
     }
 
     public AddProductController(PartService partService) {
+
         this.partService = partService;
     }
 // make the add and remove buttons work
@@ -142,6 +150,7 @@ public class AddProductController {
         else{
         product1.getParts().add(partService.findById(theID));
         partService.findById(theID).getProducts().add(product1);
+        @SuppressWarnings("DuplicatedCode")
         ProductService productService = context.getBean(ProductServiceImpl.class);
         productService.save(product1);
         partService.save(partService.findById(theID));
@@ -155,12 +164,14 @@ public class AddProductController {
         return "productForm";}
  //        return "confirmationassocpart";
     }
+    @SuppressWarnings("SameReturnValue")
     @GetMapping("/removepart")
     public String removePart(@RequestParam("partID") int theID, Model theModel){
         theModel.addAttribute("product", product);
       //  Product product1=new Product();
         product1.getParts().remove(partService.findById(theID));
         partService.findById(theID).getProducts().remove(product1);
+        @SuppressWarnings("DuplicatedCode")
         ProductService productService = context.getBean(ProductServiceImpl.class);
         productService.save(product1);
         partService.save(partService.findById(theID));
